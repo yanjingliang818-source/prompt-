@@ -1,0 +1,18 @@
+# Android and Gradle
+.gradle/
+.kotlin/
+**/build/
+local.properties
+
+# Temporary and generated files
+.tmp/
+.agents/
+*.log
+
+# Older release artifacts; the verified 2.3.10 APK in dist/ is retained.
+release/*.apk
+
+# IDE and operating-system files
+.idea/
+*.iml
+.DS_Store
